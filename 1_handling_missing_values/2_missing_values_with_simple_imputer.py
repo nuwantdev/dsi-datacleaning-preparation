@@ -37,7 +37,6 @@ print(my_df1)
 my_df2 = simple_imputer.fit_transform(my_df)
 print(my_df2)
 
-
 # Assign imputed values to a DataFrame
 my_df4 = pd.DataFrame(data=simple_imputer.fit_transform(my_df), columns=my_df.columns)
 print(my_df4)
