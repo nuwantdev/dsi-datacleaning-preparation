@@ -7,7 +7,10 @@ authors = [
     { name = "nuwantdev", email = "nuwant.dev@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+]
 
 [project.scripts]
 dsi-datacleaning-preparation = "dsi_datacleaning_preparation:main"
