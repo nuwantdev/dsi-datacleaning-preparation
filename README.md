@@ -1,12 +1,12 @@
 # Data Cleaning & Preparation Checklist
 ## 1. Missing Values
-    You can ***drop the missing data*** completely or follow a suitable ***imputation approach***.
+    You can **drop the missing data** completely or follow a suitable ***imputation approach***.
 
     You can use Pandas or scilit-learn imputation approches. scikit-learn approach is more clean because data cleaning logic 
     is with the single phase in ML the pipeline. However can do with both Pandas and scikit-learn
 
-    ### scikit-learn Imputation methods
-    - ***SimpleImputer*** from scikit-learn enables the static imputation of missing values, using either
+    ***scikit-learn Imputation methods***
+    - **SimpleImputer** from scikit-learn enables the static imputation of missing values, using either
       a **constant value** or a column **mean, median or even the most common value (mode)**
     - **KNNImputer** from the scikit-learn library using the k-nearest-neighbours algorithm to **dynamically** impute
       missing numerical values by utilising other data-points that **appear similar** across other available numerical features.
