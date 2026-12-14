@@ -27,3 +27,9 @@ for k_value in k:
     error_ = abs(temp_value - forcely_removed_value)
     k_errors.append((k_value, error_))
 print(k_errors)
+
+
+knn_imputer = KNNImputer(n_neighbors=1, weights="distance")
+my_df1 = pd.DataFrame(data=knn_imputer.fit_transform(my_df), columns=my_df.columns)
+print()
+print(my_df1)
