@@ -16,6 +16,11 @@
 2. Duplicate Data & Low Varation Data
 3. Incorrect Data or Irrelevant Data
 4. Categorical Variables
+   Use One-Hot Encoding to handle the categorical features.
+
+   - The **Dummy Variable Trap** is where input variables perfectly predict each other - **Creating multicollinearity**
+     So, Solution to the Dummy Variable Trap is removing one column of the generated one hot encoded classes
+     Eg: If you created 5 dummy vaiable columns, Remove 1
 5. Outliers
 6. Feature Scaling
 7. Feature Engineering & Feature Selection
