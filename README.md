@@ -22,6 +22,7 @@
      So, Solution to the Dummy Variable Trap is removing one column of the generated one hot encoded classes
      Eg: If you created 5 dummy vaiable columns, Remove 1
 5. Outliers
+   **Outlier** can be any value that differs **significantly** from other values
 6. Feature Scaling
 7. Feature Engineering & Feature Selection
 8. Validation Split
