@@ -38,4 +38,13 @@ The two most common techniques are **Standardization** and **Normalization**
 - **Normalization**: Rescales data so that it exists in a range between 0 and 1
 
 7. Feature Engineering & Feature Selection
+**Feature Selection** is the process used to select the **input variables** that are **most important** to your Machine Learning task.
+**Why use feature selection**
+- Lower Compitational Cost
+- Easier to Understand & Explain
+- Improved Model Accuracy
+**Methods**
+- Correlation Matrix
+- Univariate Feature: Selection (Applying statistical tests to find relationships between the output variable. and each input variable in isolation)
+- Recursive Feature Elimination (RFE): Fits a model that starts with **all** input variables, then **iteratively removes** those with the **weakest relationship** with the output until the desired number of features is reached.
 8. Validation Split
