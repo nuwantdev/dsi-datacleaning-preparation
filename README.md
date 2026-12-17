@@ -23,6 +23,19 @@
      Eg: If you created 5 dummy vaiable columns, Remove 1
 5. Outliers
    **Outlier** can be any value that differs **significantly** from other values
+   
+   We can detect and remove outliers as following methods,
+   1. Using percentiles
+   2. Using std
+   3. z-score
+   4. modified z-score
+
 6. Feature Scaling
+Feature scaling is where we force the values from different columns to exist on the same scale, in order to enhance the learning capabilities of the model.
+
+The two most common techniques are **Standardization** and **Normalization**
+- **Standardization**: Rescales data to have a mean of 0 and standard deviation of 1
+- **Normalization**: Rescales data so that it exists in a range between 0 and 1
+
 7. Feature Engineering & Feature Selection
 8. Validation Split
