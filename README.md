@@ -46,5 +46,5 @@ The two most common techniques are **Standardization** and **Normalization**
 **Methods**
 - Correlation Matrix
 - Univariate Feature: Selection (Applying statistical tests to find relationships between the output variable. and each input variable in isolation)
-- Recursive Feature Elimination (RFE): Fits a model that starts with **all** input variables, then **iteratively removes** those with the **weakest relationship** with the output until the desired number of features is reached.
+- Recursive Feature Elimination (RFE): Fits a model that starts with **all** input variables, then **iteratively removes** those with the **weakest relationship** with the output until the desired number of features is reached. -> RFECV (Recursive Feature Elimination with Corss Validation)
 8. Validation Split
